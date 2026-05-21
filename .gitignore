@@ -1,0 +1,40 @@
+# ==========================================
+# Entornos Virtuales (¡NUNCA SE SUBEN!)
+# ==========================================
+proyecto_ml/
+venv/
+.venv/
+env/
+.env/
+
+# ==========================================
+# Archivos compilados de Python (Caché)
+# ==========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ==========================================
+# Configuraciones locales de tu Editor de Código
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Archivos basura del Sistema Operativo
+# ==========================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# ==========================================
+# Datos y Datasets (Opcional)
+# ==========================================
+# Nota: Si tu Dry_Bean.csv pesa poco, déjalo comentado para que se suba.
+# Si en el futuro usas datasets de más de 50MB, descomenta la línea de abajo:
+# *.csv
+# *.xlsx
